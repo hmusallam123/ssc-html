@@ -1,0 +1,4 @@
+# Ready-made pages: nothing to build, no variables needed.
+[build]
+  publish = "site"
+  command = ""

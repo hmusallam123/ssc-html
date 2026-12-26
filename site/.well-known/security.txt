@@ -1,0 +1,4 @@
+Contact: mailto:info@stratvorajo.com
+Expires: 2027-11-22T00:00:00Z
+Preferred-Languages: en, ar
+Canonical: https://stratvorajo.com/.well-known/security.txt
